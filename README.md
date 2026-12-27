@@ -1,16 +1,39 @@
-## Hi there 👋
+👋 Hi, I'm Zakaria Hamada
 
-<!--
-**zakariahamada/zakariahamada** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Information Systems Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a second-year Information Systems student from Fayoum, Egypt, passionate about software development and technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building applications, learning new technologies, and turning ideas into real projects.
+
+💻 Technical Skills
+
+- Python
+- Flutter & Dart
+- HTML & CSS
+- JavaScript
+- Firebase
+- Git & GitHub
+
+🚀 My Projects
+
+- Sekrito (GlucoHero): A Flutter application designed to support children with diabetes.
+- NEXORA: A software and technology project.
+- PIXORA: A creative design and digital branding project.
+- CYBERNEXA: A cybersecurity-focused project.
+
+📚 Currently Learning
+
+- Artificial Intelligence
+- Software Engineering
+- Database Management (SQL)
+
+📫 Contact Me
+
+- Email: hrzakaria75@gmail.com
+- GitHub: https://github.com/zakariahamada
+- Location: Fayoum, Egypt
+
+---
+
+Building, learning, and improving every day. 🚀
